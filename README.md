@@ -1,8 +1,8 @@
 # Oracle EBS AI Agents
 
-This repository documents a set of AI agent and report bot concepts designed around Oracle E-Business Suite (EBS) business workflows.
+This repository documents AI agent and report bot concepts designed around Oracle E-Business Suite workflows. It is a documentation-only portfolio project intended to present product thinking, workflow design, PRD-style concepts, and AI-enabled business intelligence ideas.
 
-The goal is to explore how AI agents can support enterprise users by turning complex ERP data into natural-language answers, KPI summaries, dashboards, and decision-support recommendations.
+These concepts are not presented as deployed production systems. The repository does not include implementation code, credentials, secrets, private data, client-specific data, or live Oracle EBS integrations.
 
 ## Focus Areas
 
@@ -11,43 +11,29 @@ The goal is to explore how AI agents can support enterprise users by turning com
 - Natural-language business intelligence
 - ERP data access and summarization
 - Workflow automation
-- KPI dashboards and executive reporting
+- KPI dashboards
 - Arabic/English business Q&A
 
-## Included Agent Concepts
+## Agent Concepts
 
-### 1. Logistics Command Center Report Bot
-A conversational report bot for logistics teams that unifies shipment, warehouse, cost, risk, and carrier insights into one AI-powered command center.
+| Agent | Description |
+| --- | --- |
+| [Logistics Command Center Report Bot](agents/logistics-command-center.md) | Conversational logistics reporting across shipments, warehouses, fulfillment, costs, risks, and carriers. |
+| [Account Advisor Agent](agents/account-advisor-agent.md) | Account intelligence assistant for customer summaries, invoice context, contacts, attached documents, risks, and opportunities. |
+| [EarlyPay Optimizer](agents/earlypay-optimizer.md) | Finance automation concept for identifying early payment discount opportunities using approved invoices, supplier terms, and liquidity constraints. |
+| [Financial Risk / Monte Carlo Agent](agents/financial-risk-monte-carlo-agent.md) | Financial risk analysis concept using probabilistic simulation logic instead of simple best-case/worst-case scenarios. |
+| [Reverse Logistics & Returns Analytics](agents/reverse-logistics-returns-analytics.md) | Returns analytics concept for RMA trends, return reasons, cycle time, financial impact, and improvement opportunities. |
 
-### 2. Account Advisor Agent
-An AI agent that prepares account-level summaries by combining structured Oracle EBS data with attached business documents and research reports.
+## Documentation
 
-### 3. EarlyPay Optimizer
-A finance automation concept for identifying early payment discount opportunities based on approved invoices, supplier profiles, and cash availability.
+- [Architecture Overview](docs/architecture-overview.md)
+- [Sample Questions](docs/sample-questions.md)
+- [Limitations and Safety](docs/limitations-and-safety.md)
 
-### 4. Financial Risk / Monte Carlo Agent
-A risk analysis agent that uses Monte Carlo simulation concepts to estimate the probability of achieving financial targets under uncertain business variables.
+## Intended Use
 
-### 5. Reverse Logistics & Returns Analytics
-An analytics concept for understanding product returns, RMA patterns, root causes, processing time, and financial impact.
+This repository is suitable for GitHub portfolio review, scholarship applications, AI internship applications, and discussions about ERP modernization, AI agents, and natural-language reporting. It is designed to communicate concepts clearly without overstating production readiness.
 
-## Repository Purpose
+## Status
 
-This is a concept and documentation repository. It is intended to demonstrate:
-
-- AI agent design thinking
-- Enterprise workflow understanding
-- Oracle EBS data awareness
-- Business problem framing
-- Product requirement documentation
-- Safe, read-only AI reporting concepts
-
-## Important Note
-
-This repository does not contain production credentials, private client data, or real Oracle EBS access.  
-All examples are conceptual and intended for portfolio and learning purposes.
-
-## Author
-
-Amr Aboelhassan  
-AI Engineering Student | Applied AI, Automation & Intelligent Systems
+Documentation-only concept repository. No production deployment, source code, credentials, or real business data are included.
